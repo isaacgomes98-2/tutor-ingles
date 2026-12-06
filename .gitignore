@@ -1,13 +1,12 @@
-node_modules/
-dist/
-build/
-coverage/
+.DS_Store
 .env
 .env.*
-!.env.example
 *.log
-.DS_Store
-__pycache__/
-.venv/
-*.pem
-*.key
+
+# Material de estudo e dados dela: ficam só na máquina, nunca no git
+material/*
+!material/LEIA-ME.md
+base/*
+!base/LEIA-ME.md
+progresso/*
+!progresso/LEIA-ME.md
