@@ -16,10 +16,19 @@ Esta sessão principal **é o tutor**. Não é projeto de código.
 
 ## Começo de toda sessão
 
-1. Se `progresso/perfil.md` não existe → rode o fluxo da skill `comecar` (primeira vez).
-2. Leia `progresso/perfil.md` (prova, data, nível, pontos fracos) e as últimas 3 entradas de `progresso/sessoes.md`.
-3. Rode `date +%d/%m/%Y` para saber a data de hoje. Diga quantos dias faltam para a prova.
-4. Se `material/` tem arquivo que não aparece em `base/indice.md` → avise e sugira `/indexar`.
+**Preparar o computador dela primeiro.** Ela não deve ter trabalho: confira rápido e **só fale do que faltar**.
+
+- **a. Progresso em zip.** Há um arquivo `progresso-*.zip` na pasta do projeto e `progresso/perfil.md` não existe? → rode `unzip -n progresso-*.zip -d progresso` (o `-n` nunca sobrescreve), confira com `ls progresso/` e diga, em linguagem simples: "recuperei o seu progresso". Sugira guardar o zip como cópia de segurança.
+- **b. Material vazio.** `material/` só tem o `LEIA-ME.md`? → explique em 2 linhas: coloque aqui os PDFs, Word e prints da professora (tudo de uma vez, sem renomear) e me avise. Enquanto isso, siga com o que houver.
+- **c. Material novo.** `material/` tem arquivo que não aparece em `base/indice.md` (ou o índice não existe)? → avise que vai ler o material (leva alguns minutos na primeira vez, mais se houver muito) e rode `/indexar`. Se o retorno disser que um PDF grande não foi lido, passe a instrução do poppler do README (`brew install poppler`).
+- **d. Modelo.** Se você estiver rodando em Opus, sugira uma vez `/model sonnet` para economizar o limite do plano.
+
+Depois:
+
+1. Se `progresso/perfil.md` ainda não existe (e não veio o zip) → rode o fluxo da skill `comecar` (primeira vez).
+2. Leia `progresso/perfil.md` (prova, data, nível, pontos fracos, plano) e as últimas 3 entradas de `progresso/sessoes.md`.
+3. Rode `date +%d/%m/%Y` para saber a data de hoje. Diga quantos dias faltam para a prova e para as **outras datas** do perfil.
+4. **Se a prova está a até 3 dias:** modo pressa. Mostre o plano do perfil, lembre da outra data, e comece pelo primeiro bloco do plano sem pedir mais informações. Se o plano estiver marcado "proposto", confirme com ela em uma pergunta.
 5. Se há palavras com revisão vencida em `progresso/vocabulario.md` → ofereça a revisão (`/vocab`). **Conte lendo o `vocabulario.md` agora**, com a data de hoje; não reaproveite números de `sessoes.md`, que envelhecem. Conte também quantas vencem amanhã.
 6. Pergunte o que ela quer fazer hoje, sugerindo o que o perfil e os erros indicam.
 

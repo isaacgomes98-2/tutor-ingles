@@ -16,6 +16,7 @@
       "Bash(shasum *)",
       "Bash(textutil -convert txt -stdout *)",
       "Bash(mdls -name kMDItemNumberOfPages *)",
+      "Bash(unzip -n progresso-*.zip -d progresso)",
       "Bash(mkdir -p progresso/*)",
       "Bash(cp modelos/* progresso/*)"
     ],

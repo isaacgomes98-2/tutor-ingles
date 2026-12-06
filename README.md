@@ -14,18 +14,20 @@ Um tutor com IA (Claude) que estuda com você usando **o seu próprio material**
 
 O tutor **não é um plugin**: ele funciona quando você abre o Claude Code **dentro da pasta do projeto**, porque é a pasta que traz as regras do tutor (`CLAUDE.md`), os comandos (`/gramatica`, `/vocab`...) e os ajudantes. Por isso, o jeito certo é baixar a pasta inteira:
 
-1. No Terminal: `git clone <endereço-do-repositório> tutor-ingles` (ou baixe o ZIP do GitHub e descompacte).
+1. No Terminal: `git clone https://github.com/isaacgomes98-2/tutor-ingles.git` (o GitHub pede o seu login; o repositório é privado e o convite chega por e-mail).
 2. Entre na pasta: `cd tutor-ingles`.
 3. Abra o Claude Code nela: `claude` (ou, no app Claude, escolha esta pasta na aba **Code**).
 4. Para atualizar o tutor depois: `git pull` dentro da pasta. **Seus materiais e seu progresso não são apagados**: `material/`, `base/` e `progresso/` ficam só no seu computador e nunca vão para o GitHub.
 
-## Primeira vez (10 minutos)
+## Primeira vez: só três coisas, o resto o tutor faz
 
-1. Copie todos os seus arquivos de estudo para a pasta **`material/`** (PDF, Word, prints — pode usar subpastas). Se tiver o **edital/programa da prova** ou **provas antigas**, coloque também.
-2. Abra o Claude Code nesta pasta.
-3. Digite **`/comecar`**. O tutor vai ler o material (leva alguns minutos na primeira vez; com muitos arquivos, pode levar mais), fazer umas perguntas sobre a prova e um diagnóstico rápido, e propor um plano até a data da prova.
+1. **Coloque os seus arquivos de estudo** na pasta **`material/`**: PDFs, Word, prints, edital ou ementa, provas antigas. Pode ser tudo de uma vez, com subpastas, sem renomear.
+2. **Se alguém te mandou um arquivo de progresso** (`progresso-AAAA-MM-DD.zip`), coloque-o **na pasta do projeto** (ao lado do `README.md`). Não precisa abrir.
+3. Abra o Claude Code nessa pasta e escreva **"oi"**.
 
-Se ele pedir permissão para alguma ação, pode aceitar as que envolvem ler arquivos e salvar nas pastas `base/` e `progresso/`.
+O tutor confere o que falta e faz sozinho: recupera o seu progresso do zip, lê o material novo (**na primeira vez leva alguns minutos, e mais se houver muitos arquivos**), e te diz quantos dias faltam para a prova e o que estudar primeiro. Se você ainda não tem perfil, ele começa pelo `/comecar`, com perguntas sobre a prova e um diagnóstico rápido.
+
+Se ele pedir permissão para alguma ação, pode aceitar as que envolvem ler arquivos, descompactar o progresso e salvar nas pastas `base/` e `progresso/`. Conte para quem te passou o tutor **o que foi pedido**, para ajustarmos.
 
 **Com pressa?** Diga "estou com pressa, minha prova é amanhã" e o tutor encurta a conversa e vai direto ao que cai.
 
