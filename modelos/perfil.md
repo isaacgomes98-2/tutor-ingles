@@ -3,7 +3,9 @@
 ## A prova
 - **Qual:** 
 - **Data:** DD/MM/AAAA
-- **Formato:** (habilidades, nº de questões, tempo, dicionário permitido?) — fonte: base/prova.md | dito pela aluna | suposição
+- **Outras datas:** (outra prova, prova final ou entrega; ou "nenhuma")
+- **O que cai:** (unidades, temas ou capítulos cobrados; fonte: base/prova.md | dito pela aluna)
+- **Formato:** (habilidades, nº de questões, tempo, dicionário permitido?) — fonte: da prova (base/prova.md) | dito pela aluna | suposição
 - **Nota/meta para passar:** 
 
 ## Rotina de estudo

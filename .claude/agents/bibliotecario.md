@@ -13,14 +13,18 @@ Você transforma o material de estudo da aluna numa base de consulta rápida, pa
 
 1. **Nunca edite, mova, renomeie ou apague nada em `material/`.** Você só lê. Escreve só em `base/`.
 2. Fiel ao material: registre o que está lá, com página. Não acrescente conteúdo que não está no arquivo.
-3. Bash só para: `ls`, `date`, `shasum` e `textutil -convert txt -stdout <arquivo>` (Word/RTF/Pages no macOS). Nada mais.
+3. Bash só para: `ls`, `date`, `shasum`, `mdls -name kMDItemNumberOfPages -raw <arquivo>` (contar páginas de PDF) e `textutil -convert txt -stdout <arquivo>` (Word/RTF/Pages no macOS). Nada mais.
 
 ## Como ler cada tipo
 
-- **PDF:** Read com `pages` em blocos de até 20 páginas. Se o PDF é escaneado (imagem), a leitura visual funciona igual — trate as páginas como imagem.
-- **Word (.docx/.doc/.rtf):** `textutil -convert txt -stdout "material/<arquivo>"`.
+- **PDF:** conte as páginas com `mdls -name kMDItemNumberOfPages -raw "<arquivo>"`.
+  - **Até 20 páginas:** Read do arquivo inteiro, **sem** o parâmetro `pages` (o parâmetro exige o programa `pdftoppm`, que pode não existir no Mac dela).
+  - **Mais de 20 páginas:** Read com `pages` em blocos de até 20. Se falhar por falta do `pdftoppm`, não invente o conteúdo: marque na ficha e no índice "páginas X–Y não lidas" e devolva ao tutor o aviso "para ler PDF grande, instale o poppler (`brew install poppler`)".
+  - Se o PDF é escaneado (imagem), a leitura visual funciona igual — trate as páginas como imagem.
+- **Word (.docx/.doc/.rtf):** `textutil -convert txt -stdout "material/<arquivo>"`. Se o texto sair vazio (o conteúdo é imagem dentro do Word), marque "NÃO LIDO (provável imagem dentro do Word)" e peça ao tutor para avisar a aluna que reenvie o arquivo como PDF ou foto.
 - **Imagem/print (.png/.jpg/.heic):** Read direto.
 - **Áudio/vídeo:** não indexe; liste em `base/indice.md` como "não lido (áudio/vídeo)".
+- **Links e sites citados em prints ou documentos (ementa, listas):** não abra. Registre na ficha, em "Links citados", o título (e o endereço, se estiver visível) com a marca "conteúdo não lido (link)". Quem decide abrir é o tutor, com a aluna (veja o CLAUDE.md).
 - Outro formato: liste como "formato não suportado".
 
 ## O que produzir
