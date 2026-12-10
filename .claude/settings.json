@@ -37,7 +37,6 @@
       "Bash(find * -delete*)",
       "Bash(git clean *)",
       "Bash(git rm *)",
-      "Bash(git push *)",
       "Bash(curl *)",
       "Read(./.env)",
       "Read(./.env.*)"
