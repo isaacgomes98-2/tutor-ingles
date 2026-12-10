@@ -1,4 +1,4 @@
 # progresso/
 
-Criada no `/comecar` a partir de `modelos/`. É a memória do tutor sobre a aluna: perfil, vocabulário, erros, sessões e simulados.
-Fica só na máquina dela (fora do git).
+Criada no `/comecar` a partir de `modelos/`. É a memória do tutor sobre quem estuda: perfil, vocabulário, erros, sessões e simulados.
+Fica só no seu computador (fora do git).

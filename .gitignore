@@ -5,7 +5,7 @@
 *.zip
 .claude/settings.local.json
 
-# Material de estudo e dados dela: ficam só na máquina, nunca no git
+# Material de estudo e dados pessoais: ficam só na máquina, nunca no git
 material/*
 !material/LEIA-ME.md
 base/*

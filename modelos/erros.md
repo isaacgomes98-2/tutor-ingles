@@ -4,6 +4,6 @@ Um bloco por tema (um tema por regra gramatical, ex.: "Present Perfect: have/has
 
 <!-- modelo de bloco:
 ## <Tema> — contagem: N — estado: aberto | melhorando (DD/MM/AAAA)
-| Data | Ela escreveu | Correto | Regra em 1 linha |
+| Data | Escreveu | Correto | Regra em 1 linha |
 |---|---|---|---|
 -->
